@@ -1,0 +1,31 @@
+scola-lite/
+│
+├── backend/
+│   ├── package.json
+│   ├── server.js
+│   ├── .env.example
+│   ├── src/
+│   │   ├── config/db.js
+│   │   ├── routes/
+│   │   │   ├── auth.js
+│   │   │   ├── courses.js
+│   │   │   ├── homework.js
+│   │   │   ├── grades.js
+│   │   │   ├── payments.js
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   └── middleware/authMiddleware.js
+│   └── README.md
+│
+├── frontend/
+│   ├── package.json
+│   ├── vite.config.js
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   ├── pages/
+│   │   ├── components/
+│   │   └── services/api.js
+│   └── README.md
+│
+└── README.md
